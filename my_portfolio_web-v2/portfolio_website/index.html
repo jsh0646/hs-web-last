@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>장성훈 포트폴리오 | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- 네비게이션 바 -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">MyPortfolio.</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">나를 소개합니다</a></li>
+                    <li><a href="#skills">사용 언어 & 기술</a></li>
+                    <li><a href="#projects">수업 프로젝트</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 메인 배너 -->
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="badge">개발자 포트폴리오</span>
+            <h1>안녕하세요, <span class="highlight">장성훈</span>입니다.</h1>
+            <p class="subtitle">한신대학교 AISW계열 1학년 · 배움을 즐기고 직접 구현하며 성장하는 공간입니다.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">프로젝트 보러가기</a>
+                <a href="#about" class="btn secondary-btn">자기소개 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1. 나를 소개하는 칸 -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">나를 소개합니다</h2>
+            <div class="about-card">
+                <img src="profile.png" alt="장성훈 프로필 사진" class="profile-img">
+                <div class="about-text">
+                    <h3>안녕하세요! 한신대학교 AISW계열 1학년 202678239 장성훈입니다.</h3>
+                    <p>
+                        소프트웨어와 웹 개발에 열정을 가지고 공부하고 있는 한신대학교 AISW계열 1학년 학생입니다.
+                        수업 시간에 배운 웹 기초 지식과 AI 도구를 적극 활용하여 실제로 동작하는 웹 서비스를 구현하는 과정에서 큰 보람을 느낍니다.
+                    </p>
+                    <p>
+                        앞으로도 다양한 프로그래밍 언어와 프로젝트를 경험하며 탄탄한 개발 역량을 쌓아가고 있습니다.
+                    </p>
+                    <div class="contact-info">
+                        <div class="info-item"><strong>소속:</strong> 한신대학교 AISW계열 1학년</div>
+                        <div class="info-item"><strong>학번:</strong> 202678239</div>
+                        <div class="info-item"><strong>이름:</strong> 장성훈</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 내가 사용하는 언어 칸 -->
+    <section id="skills" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">사용 언어 & 기술 스택</h2>
+            <p class="section-desc">수업 및 개인 학습을 통해 다루어 본 프로그래밍 언어와 도구들입니다.</p>
+            
+            <div class="skills-grid">
+                <!-- 언어 카드 1 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <h3>HTML5 / CSS3</h3>
+                        <span class="level-badge">웹 구조·스타일</span>
+                    </div>
+                    <p>웹 페이지의 시맨틱 구조를 설계하고 반응형 레이아웃과 깔끔한 UI 스타일을 구현합니다.</p>
+                </div>
+
+                <!-- 언어 카드 2 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <h3>JavaScript</h3>
+                        <span class="level-badge">주력 언어</span>
+                    </div>
+                    <p>DOM 조작, 이벤트 처리, 사용자 인증 및 동적인 웹 애플리케이션 기능을 구현합니다.</p>
+                </div>
+
+                <!-- 언어 카드 3 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <h3>Python / C</h3>
+                        <span class="level-badge">전공 기초</span>
+                    </div>
+                    <p>전공 기초 수업을 통해 프로그래밍 논리와 알고리즘, 문제 해결 능력을 익혔습니다.</p>
+                </div>
+
+                <!-- 언어 카드 4 -->
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <h3>AI 활용 개발</h3>
+                        <span class="level-badge">생산성 도구</span>
+                    </div>
+                    <p>AI 도구를 활용해 아이디어를 빠르게 프로토타이핑하고 코드 품질과 기능 완성도를 높입니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 수업시간에 했던 프로젝트를 작성하는 칸 -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-header-flex">
+                <div>
+                    <h2 class="section-title">수업 프로젝트</h2>
+                    <p class="section-desc">수업 시간에 진행했던 웹 개발 및 JavaScript 과제 결과물입니다.</p>
+                </div>
+                <!-- 프로젝트 직접 추가 버튼 -->
+                <button id="openModalBtn" class="btn primary-btn">+ 새 프로젝트 추가</button>
+            </div>
+
+            <div class="projects-grid" id="projectList">
+                <!-- 프로젝트 1 -->
+                <article class="project-card">
+                    <div class="project-tag">웹 개발 프로젝트</div>
+                    <h3>로그인 기능이 구현된 쇼핑몰 웹 사이트</h3>
+                    <p class="project-period">2026 | 개인 프로젝트</p>
+                    <p class="project-summary">
+                        HTML, CSS, JavaScript와 AI를 활용하여 실제로 로그인 등이 가능한 쇼핑몰 웹 사이트를 제작했습니다. 상품 목록 탐색부터 사용자 인증 흐름까지 실제 서비스처럼 동작하도록 구현했습니다.
+                    </p>
+                    <div class="tech-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>AI 활용</span>
+                    </div>
+                </article>
+
+                <!-- 프로젝트 2 -->
+                <article class="project-card">
+                    <div class="project-tag">자바스크립트 실습</div>
+                    <h3>JavaScript 프로그래밍 과제 (2종)</h3>
+                    <p class="project-period">2026 | 수업 과제</p>
+                    <p class="project-summary">
+                        수업 시간에 2개의 JavaScript 과제를 수행하며 동적 웹 페이지 제어, 이벤트 처리 및 핵심 로직 구현 능력을 익혔습니다.
+                    </p>
+                    <div class="tech-tags">
+                        <span>JavaScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 프로젝트 추가 모달 -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="closeModalBtn">&times;</span>
+            <h3>새 수업 프로젝트 추가</h3>
+            <form id="projectForm">
+                <div class="form-group">
+                    <label for="courseName">수업명 / 분류</label>
+                    <input type="text" id="courseName" placeholder="예: 오픈소스 소프트웨어" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectTitle">프로젝트 제목</label>
+                    <input type="text" id="projectTitle" placeholder="예: 날씨 정보 알림 봇" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectPeriod">진행 기간 및 인원</label>
+                    <input type="text" id="projectPeriod" placeholder="예: 2026.10 - 2026.11 | 개인" required>
+                </div>
+                <div class="form-group">
+                    <label for="projectDesc">프로젝트 설명</label>
+                    <textarea id="projectDesc" rows="3" placeholder="어떤 기능을 구현했고, 어떤 역할을 맡았는지 적어주세요." required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="projectTech">사용 언어/기술 (쉼표로 구분)</label>
+                    <input type="text" id="projectTech" placeholder="예: JavaScript, HTML, CSS" required>
+                </div>
+                <button type="submit" class="btn primary-btn full-width">추가하기</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 장성훈 (한신대학교 AISW계열). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
