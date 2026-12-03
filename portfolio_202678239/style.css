@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Malgun Gothic", sans-serif;
+  background-color: #f4f6f9;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* 상단 다크 네이비 배너 */
+.top-banner {
+  background-color: #111827;
+  padding: 1.5rem 1rem 3.5rem;
+  text-align: center;
+}
+
+.top-banner h1 {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #9ca3af;
+}
+
+/* 메인 컨테이너 */
+.container {
+  max-width: 720px;
+  margin: 2rem auto 3rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* 공통 카드 스타일 */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+}
+
+.card h2 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #3b66f5;
+  margin-bottom: 1rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #374151;
+}
+
+/* 기술 스택 배지 목록 */
+.tech-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tech-list li {
+  background-color: #eef2ff;
+  color: #3b66f5;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: 6px;
+}
+
+/* 프로젝트 목록 */
+.project-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.project-list li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.project-list li:first-child {
+  padding-top: 0;
+}
+
+.project-list li:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.project-list h3 {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.25rem;
+}
+
+.project-list p {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+/* 파란색 GitHub 버튼 */
+.btn-github {
+  display: inline-block;
+  margin-top: 1.25rem;
+  background-color: #3b66f5;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.65rem 1.15rem;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.btn-github:hover {
+  background-color: #2952e3;
+}
+
+/* 하단 푸터 */
+.footer {
+  text-align: center;
+  padding: 1rem 0 2rem;
+  font-size: 0.8rem;
+  color: #6b7280;
+}
